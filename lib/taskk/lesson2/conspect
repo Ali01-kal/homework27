@@ -1,0 +1,5 @@
+/*
+Конспект: cubit считается самый легкий state management 
+cubit будет идельно для маленьких проектов
+ Ошибки: BlocProvider жоқ болса, context.read<CounterCubit>() қате болады
+*/

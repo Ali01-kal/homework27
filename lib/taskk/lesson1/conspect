@@ -1,0 +1,8 @@
+/*
+Конспект: В state management bloc все бизнес логики будет отдельно от UI,
+Процесс bloc:[
+   Example: User click the button => event => bloc => state => ui
+ ]
+ Ошибки: Bloc ішінде bloc жасауға болмайды
+ BlocSelctor егер state көп болса тандап алуға болады сол үшін керек
+*/
